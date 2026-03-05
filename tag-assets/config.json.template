@@ -1,9 +1,9 @@
 {
-  "tenantId": "",
-  "userId": "",
+  "tenantId": "YOUR_TENANT_ID",
+  "userId": "YOUR_USER_ID",
   "keyConfig": {
-    "fingerprint": "",
-    "privateKey": "",
-    "passphrase": ""
+    "fingerprint": "YOUR_KEY_FINGERPRINT",
+    "privateKey": "path/to/private_key.pem",
+    "passphrase": "YOUR_PASSPHRASE_OR_EMPTY_STRING"
   }
 }
