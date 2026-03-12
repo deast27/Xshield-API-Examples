@@ -1,3 +1,4 @@
 assetname, businessValue, application, environment, role, location, owner
 crm-db-1, high, CRM, Production, DB, AWS US East, VenkyR
 crm-db-2, high, CRM, Production, DB, AWS US East, VenkyR
+web-front-1, medium, Portal, Staging, WebServer, Azure West EU, JaneD
