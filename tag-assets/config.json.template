@@ -1,9 +1,18 @@
 {
-  "tenantId": "",
-  "userId": "",
+  "_comment_tenantId": "Your Xshield tenant identifier (found in the Xshield console under Settings).",
+  "tenantId": "YOUR_TENANT_ID",
+
+  "_comment_userId": "The API user ID created in the Xshield console.",
+  "userId": "YOUR_USER_ID",
+
   "keyConfig": {
-    "fingerprint": "",
-    "privateKey": "",
-    "passphrase": ""
+    "_comment_fingerprint": "The fingerprint of the RSA public key registered with Xshield.",
+    "fingerprint": "YOUR_KEY_FINGERPRINT",
+
+    "_comment_privateKey": "Filesystem path to the PEM-encoded RSA private key file.",
+    "privateKey": "path/to/private_key.pem",
+
+    "_comment_passphrase": "Passphrase used to decrypt the private key, or an empty string if unencrypted.",
+    "passphrase": "YOUR_PASSPHRASE_OR_EMPTY_STRING"
   }
 }
